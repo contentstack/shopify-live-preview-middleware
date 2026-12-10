@@ -13,7 +13,7 @@ A middleware service for handling Shopify live preview functionality with Conten
 
 ## Prerequisites
 
-- Node.js (v20 or later)
+- Node.js (v22 or later)
 - npm or yarn
 - Contentstack account with API credentials
 

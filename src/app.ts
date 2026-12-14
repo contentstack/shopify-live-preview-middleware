@@ -27,6 +27,7 @@ const defaultLogger: FastifyServerOptions['logger'] = {
 export const buildServer = (options: BuildServerOptions = {}): FastifyInstance => {
   const server: FastifyInstance = fastify({
     logger: options.logger === undefined ? defaultLogger : options.logger,
+    bodyLimit: 1048576,
   });
 
   // Register plugins
